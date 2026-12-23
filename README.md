@@ -1,6 +1,6 @@
 ![Sree Harikumar R | Backend developer | Java · Spring Boot · PostgreSQL](./header.svg)
 
-I’m Sree, a software developer based in India. I build backend services with **Java, Spring Boot and PostgreSQL**. My favorite tests start with two requests arriving at exactly the wrong time.
+I’m Sree Harikumar, a software developer based in India. I build backend services with **Java, Spring Boot and PostgreSQL**. My favorite tests start with two requests arriving at exactly the wrong time.
 
 ## [SeatLock](https://github.com/rsreehari18/seatlock) &nbsp; / &nbsp; Who gets the last seat?
 
