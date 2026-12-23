@@ -1,6 +1,6 @@
 ![Sree Harikumar R · Backend development · Java, Spring Boot and PostgreSQL](./header.svg)
 
-I'm Sree, a software developer based in India. I’m currently focused on building backends with **Java, Spring Boot, and PostgreSQL**.
+I'm Sree Harikumar, a software developer based in India. I’m currently focused on building backends with **Java, Spring Boot, and PostgreSQL**.
 
 I like questions that start with real data. Which route costs less when the shortest road is slow? What changed between two exports when every row moved?
 
