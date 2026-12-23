@@ -1,20 +1,21 @@
-![Sree Harikumar R · Backend development · Java, Spring Boot and PostgreSQL](./header.svg)
+![Sree Harikumar R | Backend developer | Java · Spring Boot · PostgreSQL](./header.svg)
 
-I'm Sree, a software developer based in India. I’m currently focused on building backends with **Java, Spring Boot, and PostgreSQL**.
+I’m Sree, a software developer based in India. I build backend services with **Java, Spring Boot and PostgreSQL**. My favorite tests start with two requests arriving at exactly the wrong time.
 
-I like questions that start with real data. Which route costs less when the shortest road is slow? What changed between two exports when every row moved?
+## [SeatLock](https://github.com/rsreehari18/seatlock) &nbsp; / &nbsp; Who gets the last seat?
 
-### Projects to explore
+**100 concurrent requests → 1 hold, 99 conflicts.** The integration test also checks the row count in PostgreSQL. Retry the winning request and the original deadline stays put.
 
-**[Route Lab](https://github.com/rsreehari18/route-lab)** &nbsp; · &nbsp; Java, HTTP, JavaScript  
-Change the terrain on an interactive map and compare the routes a Java API returns. [Read the pathfinding code](https://github.com/rsreehari18/route-lab/blob/main/RouteLab.java)
+[Race 100 clients](https://github.com/rsreehari18/seatlock/blob/main/src/test/java/dev/sree/SeatLockTest.java) · [See the locking strategy](https://github.com/rsreehari18/seatlock#why-not-just-check-availability-first) · [Inspect the SQL](https://github.com/rsreehari18/seatlock/blob/main/src/main/resources/schema.sql)
 
-**[RowDelta](https://github.com/rsreehari18/rowdelta)** &nbsp; · &nbsp; Python, CSV, JSON  
-Compare two exports by ID and see exactly which fields changed. [Try the inventory example](https://github.com/rsreehari18/rowdelta#try-the-sample)
+## [Traceglass](https://github.com/rsreehari18/traceglass) &nbsp; / &nbsp; How does 600 ms of work fit into 480 ms?
 
-**[AgriSync](https://github.com/rsreehari18/agrisync-demo)** &nbsp; · &nbsp; Python, Streamlit  
-Explore a reconciliation workflow using synthetic data.
+In the sample checkout, inventory and pricing overlap for **180 ms**. This Python tool turns an OpenTelemetry trace into an offline waterfall and measures the gaps between calls.
 
-### More of my work
+[See the waterfall](https://github.com/rsreehari18/traceglass#traceglass) · [Check 500 interval cases](https://github.com/rsreehari18/traceglass/blob/main/test_traceglass.py)
 
-[Train consist management](https://github.com/rsreehari18/Train-Consist-Management) · [TaskMaster](https://github.com/rsreehari18/TaskMaster-Intelligent-Task-Manager) · [All repositories →](https://github.com/rsreehari18?tab=repositories)
+### More experiments
+
+[Route Lab](https://github.com/rsreehari18/route-lab) · Compare distance and cost on an interactive map  
+[RowDelta](https://github.com/rsreehari18/rowdelta) · Track changes across reordered CSV exports  
+[AgriSync](https://github.com/rsreehari18/agrisync-demo) · Explore reconciliation with synthetic data
