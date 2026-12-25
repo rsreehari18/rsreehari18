@@ -1,6 +1,14 @@
 ![Sree Harikumar R | Backend developer | Java · Spring Boot · PostgreSQL](./header.svg)
 
-I’m Sree Harikumar, a software developer based in India. I build backend services with **Java, Spring Boot and PostgreSQL**. I’m learning DevOps and cloud infrastructure by testing how those services fail and recover.
+I’m Sree Harikumar, a software developer based in India. I build backend services with **Java, Spring Boot and PostgreSQL**. I’m learning DevOps and cloud infrastructure by testing what happens when a service loses its database or a cluster loses a server.
+
+## Java projects you can try
+
+<a href="https://rsreehari18.github.io/shardshift/"><img width="49%" src="./shardshift.svg" alt="ShardShift. Compare key movement when a server joins. Open simulator."></a> <a href="https://rsreehari18.github.io/buildscope/"><img width="49%" src="./buildscope.svg" alt="BuildScope. Explore the critical path of a sample CI plan."></a>
+
+**[ShardShift](https://github.com/rsreehari18/shardshift)** · Follow 10,000 keys through a cluster change. Compare three routing strategies and see why moving fewer keys can still leave a server overloaded. [Java engine](https://github.com/rsreehari18/shardshift/blob/main/Placement.java)
+
+**[BuildScope](https://github.com/rsreehari18/buildscope)** · Turn a Git diff into a CI plan. In the sample, one inventory edit affects 7 of 12 modules. Expand a job to see why it was selected. [500 generated graph tests](https://github.com/rsreehari18/buildscope/blob/main/BuildScopeTest.java)
 
 ## [SeatLock](https://github.com/rsreehari18/seatlock) &nbsp; / &nbsp; Who gets the last seat?
 

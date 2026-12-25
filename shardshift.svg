@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="248" viewBox="0 0 420 248">
+<rect width="420" height="248" rx="14" fill="#101c2b"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#f1f5fb">
+<text x="26" y="42" font-weight="700" font-size="26">ShardShift</text>
+<text x="26" y="71" font-size="16" fill="#ccdaea">Keys moved · 6 → 7 servers</text>
+<g font-size="14"><text x="26" y="119">Modulo</text><rect x="118" y="107" width="192.60510000000002" height="14" rx="3" fill="#ffa589"/><text x="392" text-anchor="end" y="119">86.37%</text><text x="26" y="147">Ring</text><rect x="118" y="135" width="30.573300000000003" height="14" rx="3" fill="#75efd2"/><text x="392" text-anchor="end" y="147">13.71%</text><text x="26" y="175">Rendezvous</text><rect x="118" y="163" width="30.9524" height="14" rx="3" fill="#75efd2"/><text x="392" text-anchor="end" y="175">13.88%</text></g>
+<path d="M26 198H394" stroke="#344759"/>
+<text x="26" y="229" fill="#75efd2" font-weight="600" font-size="16">Try the simulator ↗</text>
+<text x="394" y="40" font-size="13" text-anchor="end" font-family="monospace" fill="#75efd2">JAVA 17+</text>
+</g></svg>

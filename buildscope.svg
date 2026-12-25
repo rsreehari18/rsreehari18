@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="248" viewBox="0 0 420 248">
+<rect width="420" height="248" rx="14" fill="#101c2b"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#f1f5fb">
+<text x="26" y="42" font-weight="700" font-size="26">BuildScope</text>
+<text x="26" y="71" font-size="16" fill="#ccdaea">Critical path · 73 s estimated</text>
+<g font-size="14"><text x="26" y="114">Inventory</text><rect x="118" y="104" width="64.60000000000001" height="11" rx="3" fill="#c4b5ff"/><text x="26" y="135">Cart</text><rect x="184.60000000000002" y="125" width="53.5" height="11" rx="3" fill="#c4b5ff"/><text x="26" y="156">Checkout</text><rect x="240.10000000000002" y="146" width="86.80000000000001" height="11" rx="3" fill="#c4b5ff"/><text x="26" y="177">Web</text><rect x="328.9" y="167" width="57.2" height="11" rx="3" fill="#c4b5ff"/></g>
+<path d="M26 198H394" stroke="#344759"/>
+<text x="26" y="229" fill="#c4b5ff" font-weight="600" font-size="16">Explore the CI plan ↗</text>
+<text x="394" y="40" font-size="13" text-anchor="end" font-family="monospace" fill="#c4b5ff">JAVA 17+</text>
+</g></svg>
