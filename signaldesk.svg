@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="228" viewBox="0 0 1060 228">
+<rect width="1060" height="228" rx="20" fill="#15332e"/>
+<g fill="#f6faf6" font-family="Arial,sans-serif">
+<path d="M38 48h14l8-19 15 40 9-29 6 8h19" fill="none" stroke="#caff69" stroke-width="4"/>
+<text x="127" y="61" font-size="40" font-weight="700">SignalDesk</text>
+<text x="40" y="112" font-size="23">Java 17  ·  Ollama  ·  Qwen2.5</text>
+<rect x="40" y="147" width="234" height="49" rx="10" fill="#caff69"/>
+<text x="59" y="179" font-size="21" fill="#15332e" font-weight="600">Replay incidents ↗</text>
+<g font-size="22">
+<text x="504" y="55" font-size="17" letter-spacing="3" fill="#b9d4ca">CORRECT DIAGNOSES</text>
+<text x="504" y="110">Alert only</text><text x="504" y="171">With telemetry</text>
+<text x="962" y="110">2/8</text><text x="962" y="171">5/8</text>
+</g>
+<g fill="none" stroke-width="34" stroke-dasharray="28 7">
+<path stroke="#385851" d="M665 102h280M665 163h280"/>
+<path stroke="#9db4ff" d="M665 102h70"/><path stroke="#caff69" d="M665 163h175"/>
+</g></g></svg>

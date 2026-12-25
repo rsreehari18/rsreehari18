@@ -2,7 +2,15 @@
 
 I’m Sree Harikumar, a software developer based in India. I build backend services with **Java, Spring Boot and PostgreSQL**. I’m learning DevOps and cloud infrastructure by testing what happens when a service loses its database or a cluster loses a server.
 
-## Java projects you can try
+## Featured · [SignalDesk](https://github.com/rsreehari18/signaldesk)
+
+[![Open SignalDesk. Java LLM incident triage, comparing alert-only and telemetry-assisted diagnoses.](./signaldesk.svg)](https://rsreehari18.github.io/signaldesk/)
+
+**Can an LLM tell a bad rollout from a database outage?** I tested Qwen on eight synthetic checkout incidents. Adding logs, metrics and deployment history took it from 2 to 5 correct diagnoses. It still guessed both times the evidence was missing.
+
+[Replay the 16 responses](https://rsreehari18.github.io/signaldesk/) · [Inspect the prompt and Java grader](https://github.com/rsreehari18/signaldesk/blob/main/src/SignalDesk.java) · [Try a custom incident](https://github.com/rsreehari18/signaldesk#try-your-own-incident)
+
+## More Java projects you can try
 
 <a href="https://rsreehari18.github.io/shardshift/"><img width="49%" src="./shardshift.svg" alt="ShardShift. Compare key movement when a server joins. Open simulator."></a> <a href="https://rsreehari18.github.io/buildscope/"><img width="49%" src="./buildscope.svg" alt="BuildScope. Explore the critical path of a sample CI plan."></a>
 
